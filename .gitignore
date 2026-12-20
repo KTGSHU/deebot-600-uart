@@ -1,0 +1,5 @@
+# Raw captures contain Wi-Fi credentials and serial numbers
+captures/
+*.log
+*.txt
+__pycache__/
