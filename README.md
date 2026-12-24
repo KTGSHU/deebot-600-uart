@@ -38,6 +38,11 @@ python3 deebot_proto.py parse 60 46 50 43 68 61 72 67 65 ...
 
 Captures from this line include your Wi-Fi password and the robot's serial number. Don't commit raw logs.
 
+## Related projects
+
+- [robot-vacuum-lift](https://github.com/KTGSHU/robot-vacuum-lift): lifts that carry a robot vacuum between floor levels.
+- [stray-scan-to-mesh](https://github.com/KTGSHU/stray-scan-to-mesh): turns phone LiDAR scans into a mesh and a robot vacuum floor plan.
+
 ## License
 
 MIT. Not affiliated with Ecovacs.
